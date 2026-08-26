@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --bg-deep: #070812;
+  --bg-mid: #0c1024;
+  --bg-panel: rgba(16, 20, 40, 0.78);
+  --fg: #eef2ff;
+  --fg-muted: #94a3c4;
+  --ens: #5298ff;
+  --ens-glow: rgba(82, 152, 255, 0.22);
+  --solana: #9945ff;
+  --solana-mint: #14f195;
+  --solana-glow: rgba(153, 69, 255, 0.2);
+  --accent: #14f195;
+  --accent-hot: #5298ff;
+  --line: rgba(82, 152, 255, 0.2);
+  --line-sol: rgba(153, 69, 255, 0.22);
+  --danger: #ff7b9c;
+  --ok: #14f195;
+}
+
+@theme inline {
+  --color-background: var(--bg-deep);
+  --color-foreground: var(--fg);
+  --font-sans: var(--font-display);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--fg);
+  font-family: var(--font-body), system-ui, sans-serif;
+  background:
+    radial-gradient(900px 520px at 0% -5%, var(--ens-glow), transparent 55%),
+    radial-gradient(800px 480px at 100% 0%, var(--solana-glow), transparent 52%),
+    radial-gradient(600px 400px at 50% 100%, rgba(20, 241, 149, 0.08), transparent 60%),
+    linear-gradient(165deg, var(--bg-deep) 0%, var(--bg-mid) 50%, #060810 100%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(153, 69, 255, 0.35);
+}
