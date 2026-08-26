@@ -1,7 +1,11 @@
+import { SiteNav } from "./components/SiteNav";
+import { HomeClient } from "./components/HomeClient";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center p-8">
-      <h1 className="text-4xl font-bold">SolPay</h1>
+    <main className="flex flex-1 flex-col">
+      <SiteNav />
+      <HomeClient />
     </main>
   );
 }
